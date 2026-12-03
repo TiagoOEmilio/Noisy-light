@@ -23,6 +23,7 @@ Utilizamos os nossos aprendizados da cadeira de Sistemas Digitais para montar um
 - Resistores              - Motor vibratório
 - Push buttons            - Cartão MicroSD
 - Protoboard              - Jumpers
+- Sensor de ruído
 - Fonte de alimentação
 
 ## Membros do Grupo Noisy Light 

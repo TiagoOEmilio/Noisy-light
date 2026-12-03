@@ -18,13 +18,13 @@ Durante a etapa de brainstorm e da produção do benchmark da nossa ideia, pensa
 
 ## Tecnologia e Componentes
 Utilizamos os nossos aprendizados da cadeira de Sistemas Digitais para montar um programa que funciona no arduino
-- Placa Uno               - Buzzer
-- LEDs RGB                - Alto-falante     
-- Resistores              - Motor vibratório
-- Push buttons            - Cartão MicroSD
-- Protoboard              - Jumpers
-- Sensor de ruído
-- Fonte de alimentação
+- Placa Uno;               - Buzzer;
+- LEDs RGB;                - Alto-falante;     
+- Resistores;              - Motor vibratório;
+- Push buttons;            - Cartão MicroSD;
+- Protoboard;              - Jumpers;
+- Sensor de ruído;
+- Fonte de alimentação;
 
 ## Membros do Grupo Noisy Light 
 ### Ciência da Computação 

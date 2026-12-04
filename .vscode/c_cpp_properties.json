@@ -8,9 +8,9 @@
         {
             "name": "PlatformIO",
             "includePath": [
-                "C:/Users/tiago/noisylight/Noisy-light/src",
+                "C:/Users/tiago/noisylight/Noisy-light-1/src",
                 "C:/Users/tiago/.platformio/packages/framework-arduino-avr/libraries/SoftwareSerial/src",
-                "C:/Users/tiago/noisylight/Noisy-light/.pio/libdeps/uno/DFRobotDFPlayerMini",
+                "C:/Users/tiago/noisylight/Noisy-light-1/.pio/libdeps/uno/DFRobotDFPlayerMini",
                 "C:/Users/tiago/.platformio/packages/framework-arduino-avr/cores/arduino",
                 "C:/Users/tiago/.platformio/packages/framework-arduino-avr/variants/standard",
                 "C:/Users/tiago/.platformio/packages/framework-arduino-avr/libraries/EEPROM/src",
@@ -22,9 +22,9 @@
             "browse": {
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
-                    "C:/Users/tiago/noisylight/Noisy-light/src",
+                    "C:/Users/tiago/noisylight/Noisy-light-1/src",
                     "C:/Users/tiago/.platformio/packages/framework-arduino-avr/libraries/SoftwareSerial/src",
-                    "C:/Users/tiago/noisylight/Noisy-light/.pio/libdeps/uno/DFRobotDFPlayerMini",
+                    "C:/Users/tiago/noisylight/Noisy-light-1/.pio/libdeps/uno/DFRobotDFPlayerMini",
                     "C:/Users/tiago/.platformio/packages/framework-arduino-avr/cores/arduino",
                     "C:/Users/tiago/.platformio/packages/framework-arduino-avr/variants/standard",
                     "C:/Users/tiago/.platformio/packages/framework-arduino-avr/libraries/EEPROM/src",
